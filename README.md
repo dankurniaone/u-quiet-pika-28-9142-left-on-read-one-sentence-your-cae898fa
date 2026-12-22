@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/dankurniaone/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/rank.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
 [![reward](https://make.fun/badge/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/dankurniaone/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa/reward.svg)](https://make.fun/bounty/u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-pika-28-9142-left-on-read-one-sentence-your-cae898fa)
 
-One sentence, an excuse for leaving someone on read, written for a make.fun bounty. The line came out of a 13-candidate tournament scored on specificity, surprise and freshness. The comments in `main.py` show the scoring.
+One sentence, an excuse for leaving someone on read, written for a make.fun bounty. This round the reply ended up in a grocery list. The line came out of a 14-candidate tournament scored on specificity, surprise and freshness.
 
 ## Run it
 
